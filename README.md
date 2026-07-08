@@ -1,6 +1,6 @@
 # Agentic-AI-LS-26-Capstone-Project (StudyBuddy)
 
-**Prakhar Gupta — 23B0771**
+# Prakhar Gupta — 23B0771
 
 ## Problem
 
